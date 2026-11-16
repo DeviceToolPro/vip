@@ -15,6 +15,23 @@ MD5sum: 122ca806a6cf249e8ef3bf6199bfd07f
 SHA1: dfc93358c9541ef26804a6b63df58687f2048dae
 SHA256: 094c9701e6170015b147b21855fbe3dea934b063df70e82e1afbe68b19e8406e
 
+Package: com.ban.devicetool
+Name: DeviceTool
+Description: An awesome application for Device Management!
+Maintainer: LeHong
+Author: LeHong
+Section: Utilities
+Depends: firmware (>= 15.0), ellekit, ldid, openssh, sqlite3, adv-cmds, coreutils, system-cmds, network-cmds, shell-cmds, ca-certificates, uikittools
+Recommends: com.tigisoftware.filza
+Architecture: iphoneos-arm64
+Version: 0.107.1
+Installed-Size: 1784
+Filename: debs_VIP/com.ban.devicetool_0.107.1.deb
+Size: 414872
+MD5sum: 2dbd2930576fd6f3ef5a3f968f1a4776
+SHA1: 92c1c94a8623f511699a1b244c74a59b6d71c6c5
+SHA256: ce4b13cd363fc17411a58d5f45601de0e16a8b29e0513a12215e769df77f79f2
+
 Package: me.autotouch.autotouch.ios8.inputtext
 Name: AutoTouch InputText
 Description: Record and playback touch operations, play macro scripts automatically.
