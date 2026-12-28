@@ -14,6 +14,22 @@ MD5sum: 05cf55ebcdb7838613fd5ed7631b576f
 SHA1: ebcc75437cbd0f48be3914a6d0ccccba8a130f59
 SHA256: 4c452346ec44881b9a3b96480826e4b82c44b4d85e9a2e59a70a1f725288ea02
 
+Package: com.aries.touchflow
+Name: TouchFlow
+Description: Lua-driven touch automation with a legacy-compatible HTTP server.
+Maintainer: aries
+Author: aries
+Section: Utilities
+Depends: firmware (>= 16.0), ellekit (>= 1.2), uikittools
+Architecture: iphoneos-arm64
+Version: 1.0.0-17
+Installed-Size: 7316
+Filename: debs_VIP/com.aries.touchflow_1.0.0-17.deb
+Size: 2145852
+MD5sum: dd754278a99e2938a204f9dcd307aa8d
+SHA1: 185f508343dad759d727eb90018182c414ca6a5d
+SHA256: 0bb0f1acf5d93092f79a13d9482bd46c6ba3a0636160b3df746cbfe6c1eb78e8
+
 Package: com.ban.devicetool
 Name: DeviceTool
 Description: An awesome application for Device Management!
